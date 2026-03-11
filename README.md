@@ -1,3 +1,4 @@
+
 SHORT REFLECTION
 
 •	What was your game idea?
@@ -13,3 +14,4 @@ For the part na nag lisod ko pag implement is ang murag algorithm sa objects lik
 •	What would you improve with more time?
 
 With more time possible ma improve pa nako ang objects like maka add pakong different variation sa bola to add more confusion sa user. Also ma improve pud nako ang scoring phase like pwede nako ma butangan ug power ranking like if baba ang high score bale beginner tittle naa siya then if taas sad kayo ug score bale Pro tittle iya kay naka ultra instinct siguro, aswell as ma improve pud nako ang difficulty by the time na taas nag score then paspas najud ang time limit.
+
